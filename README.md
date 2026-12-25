@@ -60,4 +60,4 @@ Product information is temporary and will be lost when the server restarts.
 
 ## Author
 
-OLugbuyi Samuel Oladipupo
+Olugbuyi Samuel Oladipupo
